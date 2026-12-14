@@ -25,9 +25,9 @@ I'm a Mobile Engineer and Tech Enthusiast. I love to code and learn about the la
 ### Latest commits
 
 <!-- LATEST-COMMITS:START -->
-- 🔒 Private contribution <sub>Dec 11, 2026</sub>
-- 🔒 Private contribution <sub>Dec 11, 2026</sub>
-- 🔒 Private contribution <sub>Dec 11, 2026</sub>
-- [`fc6b381`](https://github.com/andriawan24/banner-blog-maker/commit/fc6b381a9ac206a934a868431bc2e4d6ada3eb17) feat: Improve feature — [`andriawan24/banner-blog-maker`](https://github.com/andriawan24/banner-blog-maker) <sub>Dec 11, 2026</sub>
-- 🔒 Private contribution <sub>Dec 11, 2026</sub>
+- [`c73f19b`](https://github.com/andriawan24/cofinance/commit/c73f19b09e010db0d320ca5b187f57d6ff965220) docs: record the audit, localization and ci, and update the stack — [`andriawan24/cofinance`](https://github.com/andriawan24/cofinance) <sub>Dec 14, 2026</sub>
+- [`0a845eb`](https://github.com/andriawan24/cofinance/commit/0a845ebeb59665ee46af05e9def54eda9312bc9d) ci: check every pull request and deliver main to firebase app distribution — [`andriawan24/cofinance`](https://github.com/andriawan24/cofinance) <sub>Dec 14, 2026</sub>
+- [`77240f2`](https://github.com/andriawan24/cofinance/commit/77240f20eecdd1d8ed586ff9a274c3ef407f5311) test: cover the app lock, pin format, scrypt, record binding and sync — [`andriawan24/cofinance`](https://github.com/andriawan24/cofinance) <sub>Dec 14, 2026</sub>
+- [`58119f0`](https://github.com/andriawan24/cofinance/commit/58119f0c4fbcf58cd70e86363291d66ea4027df2) feat: harden security, add sign in with apple and a language picker — [`andriawan24/cofinance`](https://github.com/andriawan24/cofinance) <sub>Dec 14, 2026</sub>
+- [`cb45449`](https://github.com/andriawan24/cofinance/commit/cb45449bd4e3fe9d8d459856434ca5b57ddb3ae8) build(deps): bump kotlin, compose, firebase and gradle, and lint every module — [`andriawan24/cofinance`](https://github.com/andriawan24/cofinance) <sub>Dec 14, 2026</sub>
 <!-- LATEST-COMMITS:END -->
