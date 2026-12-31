@@ -25,9 +25,9 @@ I'm a Mobile Engineer and Tech Enthusiast. I love to code and learn about the la
 ### Latest commits
 
 <!-- LATEST-COMMITS:START -->
-- 🔒 Private contribution <sub>Dec 26, 2026</sub>
-- 🔒 Private contribution <sub>Dec 26, 2026</sub>
-- 🔒 Private contribution <sub>Dec 26, 2026</sub>
-- [`968ef5b`](https://github.com/EngageMedia-video/cinematacms/commit/968ef5b5282cc1aac4987419045c00227be59809) feat(restricted-media): add embed tokens and per-session access (#1370) — [`EngageMedia-video/cinematacms`](https://github.com/EngageMedia-video/cinematacms) <sub>Dec 23, 2026</sub>
-- 🔒 Private contribution <sub>Dec 22, 2026</sub>
+- 🔒 Private contribution <sub>Dec 31, 2026</sub>
+- 🔒 Private contribution <sub>Dec 31, 2026</sub>
+- 🔒 Private contribution <sub>Dec 31, 2026</sub>
+- 🔒 Private contribution <sub>Dec 31, 2026</sub>
+- 🔒 Private contribution <sub>Dec 31, 2026</sub>
 <!-- LATEST-COMMITS:END -->
